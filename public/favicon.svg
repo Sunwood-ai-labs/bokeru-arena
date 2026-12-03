@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64" role="img" aria-label="BOKERU ARENA Icon">
+  <defs>
+    <linearGradient id="goldTile" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#FEF08A" />
+      <stop offset="55%" stop-color="#F5C518" />
+      <stop offset="100%" stop-color="#CA8A04" />
+    </linearGradient>
+  </defs>
+  <rect x="2" y="2" width="60" height="60" rx="14" fill="#0D0B10" stroke="url(#goldTile)" stroke-width="3" />
+  <!-- Contestant A (Crimson) & B (Blue) accent bars -->
+  <rect x="10" y="24" width="4" height="16" rx="2" fill="#F43F5E" />
+  <rect x="50" y="24" width="4" height="16" rx="2" fill="#0EA5E9" />
+  <!-- Stylized Golden Mic / Buzzer Crown -->
+  <rect x="24" y="13" width="16" height="24" rx="8" fill="url(#goldTile)" />
+  <path d="M19 30 C19 39, 45 39, 45 30" fill="none" stroke="#FDE047" stroke-width="3.2" stroke-linecap="round" />
+  <line x1="32" y1="39" x2="32" y2="48" stroke="#FDE047" stroke-width="3.2" stroke-linecap="round" />
+  <line x1="22" y1="49" x2="42" y2="49" stroke="#F5C518" stroke-width="3.5" stroke-linecap="round" />
+</svg>

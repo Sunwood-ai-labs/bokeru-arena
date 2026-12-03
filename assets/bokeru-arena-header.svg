@@ -1,0 +1,132 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 360" width="1200" height="360" role="img" aria-label="BOKERU ARENA — Golden Studio Real-Time AI Comedy Battle">
+  <defs>
+    <linearGradient id="bgGrad" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#14101A" />
+      <stop offset="100%" stop-color="#09080B" />
+    </linearGradient>
+    <radialGradient id="goldSpot" cx="50%" cy="10%" r="62%">
+      <stop offset="0%" stop-color="#F5C518" stop-opacity="0.26" />
+      <stop offset="100%" stop-color="#F5C518" stop-opacity="0" />
+    </radialGradient>
+    <radialGradient id="crimsonSpot" cx="14%" cy="55%" r="34%">
+      <stop offset="0%" stop-color="#F43F5E" stop-opacity="0.24" />
+      <stop offset="100%" stop-color="#F43F5E" stop-opacity="0" />
+    </radialGradient>
+    <radialGradient id="blueSpot" cx="86%" cy="55%" r="34%">
+      <stop offset="0%" stop-color="#0EA5E9" stop-opacity="0.24" />
+      <stop offset="100%" stop-color="#0EA5E9" stop-opacity="0" />
+    </radialGradient>
+    <linearGradient id="goldText" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#FEF08A" />
+      <stop offset="55%" stop-color="#F5C518" />
+      <stop offset="100%" stop-color="#CA8A04" />
+    </linearGradient>
+    <linearGradient id="lampLit" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#FEF08A" />
+      <stop offset="100%" stop-color="#D97706" />
+    </linearGradient>
+  </defs>
+
+  <!-- Studio Canvas & Spotlights -->
+  <rect x="0" y="0" width="1200" height="360" rx="20" fill="url(#bgGrad)" />
+  <rect x="0" y="0" width="1200" height="360" rx="20" fill="url(#goldSpot)" />
+  <rect x="0" y="0" width="1200" height="360" rx="20" fill="url(#crimsonSpot)" />
+  <rect x="0" y="0" width="1200" height="360" rx="20" fill="url(#blueSpot)" />
+  <rect x="10" y="10" width="1180" height="340" rx="14" fill="none" stroke="#F5C518" stroke-opacity="0.38" stroke-width="2" />
+
+  <!-- Subtle Studio Spotlight Beams -->
+  <polygon points="340,10 470,10 560,260 220,260" fill="#F5C518" fill-opacity="0.03" />
+  <polygon points="730,10 860,10 980,260 640,260" fill="#F5C518" fill-opacity="0.03" />
+
+  <!-- Left Booth A (Crimson) -->
+  <g transform="translate(58, 76)">
+    <rect x="0" y="0" width="176" height="208" rx="14" fill="#181119" stroke="#F43F5E" stroke-width="2" />
+    <text x="88" y="34" text-anchor="middle" fill="#FB7185" font-family="system-ui, -apple-system, sans-serif" font-size="13" font-weight="800" letter-spacing="1.5">CONTESTANT A</text>
+    <circle cx="88" cy="90" r="30" fill="#E11D48" stroke="#FEF08A" stroke-width="2.5" />
+    <text x="88" y="96" text-anchor="middle" fill="#FFFFFF" font-family="system-ui, -apple-system, sans-serif" font-size="18" font-weight="900">A</text>
+    <!-- Flat Waveform Bars -->
+    <g fill="#F43F5E">
+      <rect x="30" y="156" width="8" height="22" rx="3" />
+      <rect x="44" y="144" width="8" height="34" rx="3" />
+      <rect x="58" y="150" width="8" height="28" rx="3" />
+      <rect x="72" y="136" width="8" height="42" rx="3" />
+      <rect x="86" y="142" width="8" height="36" rx="3" />
+      <rect x="100" y="132" width="8" height="46" rx="3" />
+      <rect x="114" y="148" width="8" height="30" rx="3" />
+      <rect x="128" y="154" width="8" height="24" rx="3" />
+      <rect x="142" y="160" width="8" height="18" rx="3" />
+    </g>
+    <text x="88" y="196" text-anchor="middle" fill="#A1A1AA" font-family="ui-monospace, monospace" font-size="11" font-weight="700">VOICE · Puck</text>
+  </g>
+
+  <!-- Right Booth B (Electric Blue) -->
+  <g transform="translate(966, 76)">
+    <rect x="0" y="0" width="176" height="208" rx="14" fill="#101722" stroke="#0EA5E9" stroke-width="2" />
+    <text x="88" y="34" text-anchor="middle" fill="#38BDF8" font-family="system-ui, -apple-system, sans-serif" font-size="13" font-weight="800" letter-spacing="1.5">CONTESTANT B</text>
+    <circle cx="88" cy="90" r="30" fill="#0284C7" stroke="#FEF08A" stroke-width="2.5" />
+    <text x="88" y="96" text-anchor="middle" fill="#FFFFFF" font-family="system-ui, -apple-system, sans-serif" font-size="18" font-weight="900">B</text>
+    <!-- Flat Waveform Bars -->
+    <g fill="#0EA5E9">
+      <rect x="30" y="160" width="8" height="18" rx="3" />
+      <rect x="44" y="150" width="8" height="28" rx="3" />
+      <rect x="58" y="140" width="8" height="38" rx="3" />
+      <rect x="72" y="148" width="8" height="30" rx="3" />
+      <rect x="86" y="134" width="8" height="44" rx="3" />
+      <rect x="100" y="144" width="8" height="34" rx="3" />
+      <rect x="114" y="138" width="8" height="40" rx="3" />
+      <rect x="128" y="152" width="8" height="26" rx="3" />
+      <rect x="142" y="158" width="8" height="20" rx="3" />
+    </g>
+    <text x="88" y="196" text-anchor="middle" fill="#A1A1AA" font-family="ui-monospace, monospace" font-size="11" font-weight="700">VOICE · Kore</text>
+  </g>
+
+  <!-- 3-Way Audio Bridge Lines -->
+  <path d="M234 166 C272 166, 272 130, 314 130" fill="none" stroke="#FB7185" stroke-width="2.5" stroke-dasharray="6 5" />
+  <path d="M966 166 C928 166, 928 130, 886 130" fill="none" stroke="#38BDF8" stroke-width="2.5" stroke-dasharray="6 5" />
+  <circle cx="234" cy="166" r="4.5" fill="#FB7185" />
+  <circle cx="966" cy="166" r="4.5" fill="#38BDF8" />
+
+  <!-- Center Golden Stage Hero Block -->
+  <g transform="translate(314, 48)">
+    <rect x="0" y="0" width="572" height="264" rx="16" fill="#120F17" stroke="#F5C518" stroke-width="2.5" />
+
+    <!-- Top Kicker -->
+    <text x="286" y="42" text-anchor="middle" fill="#FDE047" font-family="ui-monospace, monospace" font-size="12" font-weight="700" letter-spacing="3.5">3-SESSION GEMINI LIVE AUDIO BRIDGE</text>
+
+    <!-- Main Brand Title -->
+    <text x="286" y="114" text-anchor="middle" fill="url(#goldText)" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="56" font-weight="900" letter-spacing="3">BOKERU ARENA</text>
+
+    <!-- Japanese Subtitle -->
+    <text x="286" y="148" text-anchor="middle" fill="#FAF5E8" fill-opacity="0.88" font-family="system-ui, -apple-system, sans-serif" font-size="16" font-weight="700" letter-spacing="2">ボケルアリーナ · 黄金スタジオ リアルタイム大喜利バトル</text>
+
+    <!-- 10-Lamp Gold Judging Gauge -->
+    <g transform="translate(46, 178)">
+      <rect x="0" y="0" width="42" height="28" rx="6" fill="url(#lampLit)" stroke="#FEF9C3" stroke-width="1.2" />
+      <rect x="48" y="0" width="42" height="28" rx="6" fill="url(#lampLit)" stroke="#FEF9C3" stroke-width="1.2" />
+      <rect x="96" y="0" width="42" height="28" rx="6" fill="url(#lampLit)" stroke="#FEF9C3" stroke-width="1.2" />
+      <rect x="144" y="0" width="42" height="28" rx="6" fill="url(#lampLit)" stroke="#FEF9C3" stroke-width="1.2" />
+      <rect x="192" y="0" width="42" height="28" rx="6" fill="url(#lampLit)" stroke="#FEF9C3" stroke-width="1.2" />
+      <rect x="240" y="0" width="42" height="28" rx="6" fill="url(#lampLit)" stroke="#FEF9C3" stroke-width="1.2" />
+      <rect x="288" y="0" width="42" height="28" rx="6" fill="url(#lampLit)" stroke="#FEF9C3" stroke-width="1.2" />
+      <rect x="336" y="0" width="42" height="28" rx="6" fill="url(#lampLit)" stroke="#FEF9C3" stroke-width="1.2" />
+      <rect x="384" y="0" width="42" height="28" rx="6" fill="url(#lampLit)" stroke="#FEF9C3" stroke-width="1.2" />
+      <rect x="432" y="0" width="48" height="28" rx="6" fill="#FEF08A" stroke="#FFFFFF" stroke-width="1.6" />
+
+      <g text-anchor="middle" font-family="ui-monospace, monospace" font-size="13" font-weight="800" fill="#1A1000">
+        <text x="21" y="19">1</text>
+        <text x="69" y="19">2</text>
+        <text x="117" y="19">3</text>
+        <text x="165" y="19">4</text>
+        <text x="213" y="19">5</text>
+        <text x="261" y="19">6</text>
+        <text x="309" y="19">7</text>
+        <text x="357" y="19">8</text>
+        <text x="405" y="19">9</text>
+        <text x="456" y="19">10</text>
+      </g>
+    </g>
+
+    <!-- Footer Telemetry Spec Strip -->
+    <text x="286" y="238" text-anchor="middle" fill="#A1A1AA" font-family="ui-monospace, monospace" font-size="12" font-weight="600">MC (Charon) · 24kHz → 16kHz PCM Bridge · 10-Lamp Hybrid Judge · Auto MP4</text>
+  </g>
+</svg>
