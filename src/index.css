@@ -1,0 +1,87 @@
+@import "tailwindcss";
+
+@theme {
+  --font-display: "Dela Gothic One", "Zen Kaku Gothic New", sans-serif;
+  --font-sans: "Zen Kaku Gothic New", system-ui, -apple-system, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, monospace;
+}
+
+@layer base {
+  html,
+  body,
+  #root {
+    height: 100dvh;
+    width: 100vw;
+    overflow: hidden;
+    margin: 0;
+    padding: 0;
+    font-family: var(--font-sans);
+    background-color: #09080a;
+    color: #faf5e8;
+  }
+}
+
+.studio-spotlight {
+  background:
+    radial-gradient(ellipse 65% 42% at 50% 0%, rgba(245, 197, 24, 0.14) 0%, transparent 70%),
+    radial-gradient(ellipse 40% 55% at 8% 48%, rgba(225, 29, 72, 0.11) 0%, transparent 65%),
+    radial-gradient(ellipse 40% 55% at 92% 48%, rgba(14, 165, 233, 0.11) 0%, transparent 65%),
+    linear-gradient(180deg, #0d0b0f 0%, #070609 100%);
+}
+
+.telop-outline {
+  text-shadow:
+    -2px -2px 0 #09080a,
+    2px -2px 0 #09080a,
+    -2px 2px 0 #09080a,
+    2px 2px 0 #09080a,
+    0 4px 12px rgba(0, 0, 0, 0.85);
+}
+
+.kami-flash-text {
+  text-shadow:
+    0 0 28px rgba(250, 204, 21, 0.95),
+    0 4px 0 #713f12,
+    0 8px 24px rgba(0, 0, 0, 0.9);
+}
+
+/* Thin subtle scrollbar strictly inside the internal log panel */
+.studio-scroll::-webkit-scrollbar {
+  width: 5px;
+}
+.studio-scroll::-webkit-scrollbar-track {
+  background: rgba(255, 255, 255, 0.03);
+}
+.studio-scroll::-webkit-scrollbar-thumb {
+  background: rgba(245, 197, 24, 0.35);
+  border-radius: 3px;
+}
+
+@keyframes kamiboke-pop {
+  0% {
+    opacity: 0;
+    transform: scale(0.55) rotate(-5deg);
+  }
+  22% {
+    opacity: 1;
+    transform: scale(1.08) rotate(1.5deg);
+  }
+  75% {
+    opacity: 1;
+    transform: scale(1) rotate(0deg);
+  }
+  100% {
+    opacity: 0;
+    transform: scale(1.12);
+  }
+}
+
+.animate-kamiboke {
+  animation: kamiboke-pop 2.2s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .animate-kamiboke {
+    animation: none;
+  }
+}

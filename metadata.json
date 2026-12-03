@@ -1,0 +1,6 @@
+{
+  "name": "BOKERU ARENA — ボケルアリーナ",
+  "description": "3つのGemini Liveセッション（MC・回答者A・回答者B）がリアルタイム音声でお題写真にボケ合う、黄金スタジオ大喜利バトル番組アプリ",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
